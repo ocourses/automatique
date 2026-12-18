@@ -1,5 +1,5 @@
 # Site du cours : tests, puis publication sur GitHub Pages.
-# Workflow du socle ocots-site, épinglé sur le même tag que site/socle.
+# Workflow du socle site-kit, épinglé sur le même tag que site/socle.
 # Réglage unique : Settings → Pages → Source : GitHub Actions.
 
 name: Site
@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   site:
-    uses: ocourses/ocots-site/.github/workflows/site.yml@v0.2.0
+    uses: ocourses/site-kit/.github/workflows/site.yml@v0.2.0
     permissions:
       contents: read
       pages: write
